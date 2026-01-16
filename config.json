@@ -1,0 +1,18 @@
+{
+    "sql_server": {
+        "driver": "ODBC Driver 17 for SQL Server",
+        "server" : "sjca-hrisdb-n01",
+        "database" : "HR_Analytics",
+        "username" : "pss_fin",
+        "password" : "P$$Finance@202$"
+    },
+    "snowflake": {
+        "private_key_path": "//bird/pss_finance_etl_loader/Snowflake_Info/rsa_key.p8",
+        "role": "SBG_DEVELOPER_ROLE",
+        "warehouse": "SBG_FINRPT_WH",
+        "database": "SBG_FINANCE_REPORTING",
+        "schema": "SBG",
+        "credentials_path": "//bird/pss_finance_etl_loader/Snowflake_Info/secrets.json"
+    }
+}
+
